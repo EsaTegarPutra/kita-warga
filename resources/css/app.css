@@ -1,0 +1,11 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+/* Swiper Bundle CSS */
+@import 'swiper/css/bundle';
+
+/* AOS CSS */
+@import 'aos/dist/aos.css';
+
+@import "datatables.net-bs5/css/dataTables.bootstrap5.min.css";
+
